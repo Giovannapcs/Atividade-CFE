@@ -1,0 +1,99 @@
+/*cabeçalho*/
+
+header img {
+    height: 70px;
+    width: 70px;
+
+}
+
+/*Conteudo principal*/
+main {
+    min-height: 500px;
+}
+
+
+/*banner*/
+#section-banners img {
+   height: 500px;
+}
+
+
+/*Produtos vendidos*/
+
+#section-vendidos {
+text-align: center ;
+}
+
+#section-vendidos h2 {
+    font-weight: bold;
+    padding: 20px;
+}
+#section-vendidos img {
+    height: 300px;
+    border-radius: 10px;
+}
+
+#section-vendidos .card {
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+#section-vendidos .preco{
+   color: red;
+   font-size: 18px;
+   font-weight: bold   ;
+
+}
+
+/*Rodapé*/
+footer {
+    text-align: center;
+}
+
+footer p {
+    font-weight: bold;
+    padding: 10px;
+}
+
+/*Botão Voltar topo*/
+
+/* página de login  */
+
+
+/* Formulário de cadastro*/
+
+/* Layout para grupos de cards: coloca os elementos lado a lado e responsivos */
+.card-group {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.card-group .card {
+    flex: 1 1 220px;
+    max-width: 320px;
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* garante que imagens dentro de cards fiquem ajustadas ao contêiner */
+.card-group .card img,
+.card img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    .card-group {
+        gap: 0.75rem;
+    }
+    .card-group .card {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+}
